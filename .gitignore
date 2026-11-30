@@ -1,0 +1,19 @@
+# 套件與建置產物
+node_modules
+dist
+dev-dist
+*.tsbuildinfo
+coverage
+
+# 環境變數（T2 之後會放 Supabase 設定，絕不進 repo）
+.env
+.env.*
+!.env.example
+
+# 編輯器與系統檔
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.log

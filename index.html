@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport-fit=cover：讓畫面延伸到 iPhone 瀏海與底部橫條區域，再用 safe-area 留白 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>快記 QuickLedger</title>
+    <meta name="description" content="大學生的快速記帳 App" />
+    <meta name="theme-color" content="#0f766e" />
+
+    <!-- 圖示：路徑開頭的 BASE_URL 變數，建置時會被 Vite 換成 /QuickLedger/ -->
+    <link rel="icon" href="%BASE_URL%favicon.ico" sizes="48x48" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon-180x180.png" />
+
+    <!-- iPhone「加入主畫面」：全螢幕開啟、主畫面上顯示的名稱 -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="快記" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
