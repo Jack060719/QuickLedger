@@ -1,0 +1,9 @@
+# Dependabot：每週檢查 GitHub Actions 有沒有新版本，有的話自動開 PR（會更新 ci.yml 裡固定的 SHA）
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: ci

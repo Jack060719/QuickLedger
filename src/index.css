@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+/* 全站基本設定 */
+@layer base {
+  html {
+    /* 防止 iPhone 轉橫向時自動放大字體 */
+    -webkit-text-size-adjust: 100%;
+    /* 不用 overflow-x: hidden 把橫向溢出藏起來：那會默默切掉太寬的內容，也可能讓標題列 sticky 失效。
+       畫面出現橫向捲動時，請用 Chrome 開發者工具找出太寬的元素直接修正。 */
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-family:
+      system-ui,
+      -apple-system,
+      'PingFang TC',
+      'Noto Sans TC',
+      'Microsoft JhengHei',
+      sans-serif;
+  }
+}

@@ -1,0 +1,4 @@
+# 統一用 LF 換行，避免 Windows 與 CI（Linux）上 Prettier 檢查結果不同
+* text=auto eol=lf
+*.png binary
+*.ico binary
